@@ -1,0 +1,13 @@
+{
+ "photos": [
+  {"name": "bay", "master": "bay", "ratio": "27:16", "width": 2560, "widths": [900, 1440, 1920, 2560], "quality": 56},
+  {"name": "bay-tall", "master": "bay-tall", "ratio": "1800:2081", "width": 1800, "widths": [1000, 1800], "quality": 56},
+  {"name": "blocks", "master": "blocks", "ratio": "448:211", "width": 1800, "widths": [900, 1800], "quality": 40},
+  {"name": "wrench", "master": "wrench", "ratio": "4:5", "width": 1500, "widths": [600, 1000, 1500], "quality": 54},
+  {"name": "bench", "master": "bench", "ratio": "7:3", "width": 2560, "widths": [1200, 1800, 2560], "quality": 54},
+  {"name": "rotor", "master": "rotor", "ratio": "16:9", "width": 2400, "widths": [900, 1440, 2400], "quality": 48},
+  {"name": "empty", "master": "empty", "ratio": "16:9", "width": 2400, "widths": [900, 1440, 2400], "quality": 54},
+  {"name": "keys", "master": "keys", "ratio": "16:9", "width": 2400, "widths": [900, 1440, 2400], "quality": 50},
+  {"name": "clip", "master": "clip", "ratio": "13:11", "width": 360, "widths": [180, 360], "alpha": true, "quality": 70}
+ ]
+}

@@ -1,0 +1,79 @@
+/* Every value this design uses. The page's own CSS (site.css) and the booking sheet (booking.css) read them;
+   --accent and its three derived tones are set at run time from the owner's colour (src/lib/accent.ts). */
+:root {
+  /* Page */
+  --primer: #c9cccb; /* primer grey: the wall */
+  --wall: #cfd2d5; /* the wall as the camera saw it, where a photograph runs into the page */
+  --card: #fbfbf9; /* card stock */
+  --ink: #121212;
+  --steel: #1d1e20; /* the lift: beam and posts */
+  --board: #232425; /* the key board */
+  --soft: #2b2c2d; /* reading text */
+  --muted: #55585a; /* small text: 4.5:1 or more on --card */
+  --rule: #121212; /* the card's printed lines */
+  --on-dark: #fbfbf9;
+  --on-dark-muted: #b9bcbd;
+  --danger: #b3261e;
+
+  --accent: #ffd100; /* safety yellow */
+  --on-accent: #121212;
+  --accent-ink: #5d4c00;
+  --accent-light: #ffd100;
+
+  /* The names base.css expects */
+  --paper: var(--primer);
+  --raised: var(--card);
+  --line: #a9adac;
+
+  /* Type */
+  --font-display: 'IBM Plex Sans Condensed', 'Arial Narrow', sans-serif;
+  --font-text: 'IBM Plex Sans Variable', 'Helvetica Neue', Arial, sans-serif;
+  --font-typed: 'IBM Plex Mono', 'Courier New', monospace;
+  --font-label: var(--font-display);
+
+  /* Shape and rhythm */
+  --radius: 0px;
+  --radius-lg: 0px;
+  --gutter: clamp(1.25rem, 3.34vw, 4.5rem);
+  --beam: 3.75rem; /* header height */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* The first screen is one screen; the Live Demo's floating bar takes a strip of it */
+  --screen: 100svh;
+
+  /* The booking sheet (booking.css reads only these) */
+  --bk-bg: var(--card);
+  --bk-ink: var(--ink);
+  --bk-soft: var(--soft);
+  --bk-muted: var(--muted);
+  --bk-line: #b9bcba;
+  --bk-line-strong: #6b6f70;
+  --bk-field: #ffffff;
+  --bk-wash: color-mix(in srgb, var(--accent) 34%, transparent);
+  --bk-accent: var(--accent);
+  --bk-on-accent: var(--on-accent);
+  --bk-accent-ink: var(--ink);
+  --bk-danger: var(--danger);
+  --bk-head-bg: var(--card);
+  --bk-head-ink: var(--ink);
+  --bk-head-line: var(--ink);
+  --bk-summary-bg: var(--card);
+  --bk-summary-ink: var(--ink);
+  --bk-summary-muted: var(--muted);
+  --bk-summary-line: var(--ink);
+  --bk-veil: rgb(18 18 18 / 0.72);
+  --bk-radius: 0px;
+  --bk-radius-lg: 0px;
+  --bk-day-radius: 0px;
+  --bk-title-font: var(--font-display);
+  --bk-title-weight: 700;
+  --bk-title-tracking: -0.012em;
+  --bk-title-case: none;
+  --bk-label-font: var(--font-display);
+  --bk-label-weight: 600;
+  --bk-label-size: 0.875rem;
+  --bk-label-case: none;
+  --bk-label-tracking: 0;
+  --bk-aside: 38%;
+}
+:root:has(.bdock) { --screen: calc(100svh - 4.75rem); }

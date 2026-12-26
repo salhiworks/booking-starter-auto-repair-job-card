@@ -456,3 +456,11 @@ dialog.sheet .icon-button:hover:not(:disabled) { background: var(--accent); colo
     text-wrap: balance;
   }
 }
+
+/* Long business names: src/lib/nameFit.ts marks them on <html>, and each takes the room this header really has. Short names stay as drawn. */
+[data-name] .beam__name { line-height: 1.1; }
+[data-name='long'] .beam__name { font-size: 1.0625rem; }
+@media (min-width: 768px) {
+  [data-name] .beam__name { flex-shrink: 1000; min-width: min-content; white-space: normal; text-wrap: balance; }
+  [data-name='long'] .beam__name { font-size: 1.15625rem; }
+}
